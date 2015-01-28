@@ -10,5 +10,18 @@
     <img src="images/tddface.png" id="tddface" height="600" width="600">
     <!-- optimize for blazing speed -->
     <script src="//cdnjs.cloudflare.com/ajax/libs/turbolinks/1.3.0/turbolinks.min.js"></script>
+    <script type="text/javascript">
+      window.onload = function() {
+        document.getElementById("tddface").onclick = function() {
+          document.getElementById("wups").play();
+          return false;
+        }
+      }
+    </script>
+    <audio id="wups">
+      <source src="audio/wups.ogg" type="audio/ogg; codecs=vorbis">
+      <source src="audio/wups.mp3" type="audio/mpeg">
+      <source src="audio/wups.wav" type="audio/wav">
+    </audio>
   </body>
 </html>
